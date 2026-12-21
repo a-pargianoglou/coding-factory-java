@@ -17,6 +17,11 @@ public class Student {
 
     }
 
+    public Student(int id) {
+        this.id = id;
+
+    }
+
 
     public Student(int id, String firstname, String lastname) {
         this.id = id;
