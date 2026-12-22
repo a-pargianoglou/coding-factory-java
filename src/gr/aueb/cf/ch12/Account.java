@@ -109,7 +109,7 @@ public class Account {
                 throw new Exception ("The amount must be positive");
             }
 
-            if (!this.taxNumber.equals(taxNumber)) {
+            if (!isTaxNumberValid(taxNumber)) {
                 throw new Exception("Tax number mismatch.");
             }
 
